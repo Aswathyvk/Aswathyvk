@@ -9,12 +9,14 @@
 
 ## 🧠 About Me
 
-- 🎓 MCA Graduate, CUSAT (2026), CGPA 8.02 — building production-style apps solo
-- 🧑‍💻 AI Tools Research & Testing Intern @ Expose Trendze (Mar–Jun 2026) — API validation, defect docs, Agile
+- 💼 Junior Python Developer @ Kiwisoft Solutions (Present)
+- 🏢 AppForms Developer Training @ ClaySys (Oct–Dec 2026): low-code forms, SQL Server, CRUD, C# .NET APIs
+- 🎓 MCA Graduate, CUSAT (2026), CGPA 8.02, building production-style apps solo
+- 🧑‍💻 AI Tools Research & Testing Intern @ Expose Trendze (Mar–Jun 2026): API validation, defect docs, Agile
 - 🚀 Backend-leaning full-stack dev: FastAPI/Django on the server, React on the front
-- 📊 Focused on applied ML — drift detection, NLP, RAG pipelines, forecasting
+- 📊 Focused on applied ML: drift detection, NLP, RAG pipelines, forecasting
 - ⚙️ Strong in OOP, testing (pytest), REST API design, Agile
-- 🎯 Actively looking for AI/ML, Backend, and Full-Stack roles
+- 🎯 Interested in AI/ML, Backend, and Full-Stack work
 
 ---
 
