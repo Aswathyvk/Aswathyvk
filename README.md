@@ -98,7 +98,7 @@ IBM — Python for Data Science, AI & Development · SAS — SQL
   📧 aswathyvk832@gmail.com <br>
   🔗 LinkedIn: https://www.linkedin.com/in/aswathy-vk-034465280/ <br>
   🌐 Portfolio: https://aswathyvk.github.io <br>
-  📄 Resume: https://drive.google.com/file/d/1pT60GeNMEZ7KVbiXWyyKJ1FA68dYVC9q/view?usp=drivesdk
+  📄 Resume: https://drive.google.com/file/d/1oq_zPfCf0fB92lYd0Si4NbFewItRLTJo/view?usp=drivesdk
 </p>
 
 ---
