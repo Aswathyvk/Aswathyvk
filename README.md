@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1a33,60:12457a,100:0f766e&height=200&section=header&text=ASWATHY%20VK&fontColor=ffffff&fontSize=54&desc=Junior%20Python%20Developer%20%7C%20Backend%20and%20Applied%20AI&descSize=18&descAlignY=62" width="100%" alt="Aswathy VK, Junior Python Developer">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1a33,60:12457a,100:0f766e&height=200&section=header&text=Aswathy%20VK&fontColor=ffffff&fontSize=56&desc=Junior%20Python%20Developer%20%7C%20Backend%20and%20Applied%20AI&descSize=18&descAlignY=62" width="100%" alt="Aswathy VK, Junior Python Developer">
 </p>
 
 
@@ -113,5 +113,13 @@ I build backend and full-stack applications with Python, FastAPI and React, with
 
 ---
 
+
+## 📬 Contact
+
+<p align="center">
+  📧 <a href="mailto:aswathyvk832@gmail.com">aswathyvk832@gmail.com</a><br>
+  🔗 <a href="https://www.linkedin.com/in/aswathy-vk-034465280/">linkedin.com/in/aswathy-vk-034465280</a><br>
+  🌐 <a href="https://aswathyvk.github.io">aswathyvk.github.io</a>
+</p>
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1a33,60:12457a,100:0f766e&height=100&section=footer" width="100%" alt=""></p>
