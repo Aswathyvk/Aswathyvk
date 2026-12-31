@@ -1,114 +1,117 @@
-<h1 align="center">Hi 👋, I'm Aswathy VK</h1>
-<h3 align="center">🚀 AI/ML & Full-Stack Developer | RAG · NLP · FastAPI · React</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1a33,60:12457a,100:0f766e&height=200&section=header&text=Aswathy%20VK&fontColor=ffffff&fontSize=56&desc=Junior%20Python%20Developer%20%7C%20Backend%20and%20Applied%20AI&descSize=18&descAlignY=62" width="100%" alt="Aswathy VK, Junior Python Developer">
+</p>
+
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=AI%2FML+%26+Full-Stack+Developer;RAG+%7C+NLP+%7C+Drift+Detection;FastAPI+%7C+React+%7C+Python;Building+Deployed+AI+Products&center=true&width=520&height=45">
+  <a href="https://aswathyvk.github.io"><img src="https://img.shields.io/badge/Portfolio-0a1a33?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/aswathy-vk-034465280/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:aswathyvk832@gmail.com"><img src="https://img.shields.io/badge/Email-0f766e?style=for-the-badge" alt="Email"></a>
+  <a href="https://drive.google.com/file/d/1oq_zPfCf0fB92lYd0Si4NbFewItRLTJo/view?usp=drivesdk"><img src="https://img.shields.io/badge/Resume-374151?style=for-the-badge" alt="Resume"></a>
 </p>
 
 ---
+
+## ⚡ At a Glance
+
+| 🧩 Backend | 🤖 Applied AI | 🚢 Delivery |
+|:---:|:---:|:---:|
+| FastAPI, Django, PostgreSQL, JWT | RAG, NLP, drift detection | Docker, pytest, GitHub Actions, live deploys |
 
 ## 🧠 About Me
 
-- 💼 Junior Python Developer @ Kiwisoft Solutions (Present)
-- 🏢 AppForms Developer Training @ ClaySys (Oct–Dec 2026): low-code forms, SQL Server, CRUD, C# .NET APIs
-- 🎓 MCA Graduate, CUSAT (2026), CGPA 8.02, building production-style apps solo
-- 🧑‍💻 AI Tools Research & Testing Intern @ Expose Trendze (Mar–Jun 2026): API validation, defect docs, Agile
-- 🚀 Backend-leaning full-stack dev: FastAPI/Django on the server, React on the front
-- 📊 Focused on applied ML: drift detection, NLP, RAG pipelines, forecasting
-- ⚙️ Strong in OOP, testing (pytest), REST API design, Agile
-- 🎯 Interested in AI/ML, Backend, and Full-Stack work
+I build backend and full-stack applications with Python, FastAPI and React, with a focus on applied AI.
 
----
+- 💼 **Junior Python Developer**, Kiwisoft Solutions (present)
+- 🏢 **AppForms Developer training**, ClaySys (Oct–Dec 2026): low-code forms, SQL Server, C# .NET APIs
+- 🧪 **AI Tools Research & Testing Intern**, Expose Trendze (Mar–Jun 2026): API testing, n8n workflows, AI tool benchmarking
+- 🎓 **MCA**, CUSAT (2026), CGPA 8.01
+- 📐 **BSc Mathematics**, Mahatma Gandhi College, Kannur University (CGPA 7.37)
 
 ## 🛠 Tech Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,django,react,js,tailwind,postgres,mysql,docker,git,linux,pytorch" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,django,react,js,tailwind,flutter,postgres,mysql,redis,sklearn,docker,githubactions,git,linux" alt="Python, FastAPI, Django, React, JavaScript, Tailwind, Flutter, PostgreSQL, MySQL, Redis, scikit-learn, Docker, GitHub Actions, Git, Linux">
 </p>
-
-*PyTorch used indirectly via `sentence-transformers` (TalentTrace embeddings) — not hand-written model code.*
-
----
 
 ## 🚀 Featured Projects
 
-### 🔍 drift-sentinel — ML Data Drift Detection Service
-- FastAPI service detecting data drift via KS-test & PSI, plus data quality checks
-- Layered architecture, 10 passing pytest tests, Dockerized, MIT licensed
-- **Live:** https://drift-detector-api.onrender.com/docs
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🔍 Drift Sentinel</h3>
+<p>Detects ML data drift (KS test, PSI) and data quality issues. Covered by pytest tests.</p>
+<p><code>FastAPI</code> <code>SciPy</code> <code>pytest</code> <code>Docker</code></p>
+<p><a href="https://drift-detector-api.onrender.com/docs"><b>Live demo</b></a> &nbsp;|&nbsp; <a href="https://github.com/Aswathyvk/drift-sentinel"><b>Source code</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🎙️ MeetMind</h3>
+<p>Transcribes meetings, summarizes them and emails the results.</p>
+<p><code>FastAPI</code> <code>React</code> <code>Whisper</code> <code>Groq</code></p>
+<p><a href="https://meetmind-frontend-e5lm.onrender.com"><b>Live demo</b></a> &nbsp;|&nbsp; <a href="https://github.com/Aswathyvk/meetmind"><b>Source code</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🎫 Helpdesk API</h3>
+<p>Ticketing system with role-based login and background email. Covered by pytest tests.</p>
+<p><code>FastAPI</code> <code>PostgreSQL</code> <code>Celery</code> <code>Redis</code></p>
+<p><a href="https://github.com/Aswathyvk/helpdesk-api"><b>Source code</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>📄 StudyAI</h3>
+<p>Turns a PDF into questions, notes and summaries.</p>
+<p><code>FastAPI</code> <code>React</code> <code>LLaMA 3.3</code></p>
+<p><a href="https://ai-pdf-tutor-seven.vercel.app"><b>Live demo</b></a> &nbsp;|&nbsp; <a href="https://github.com/Aswathyvk/ai-pdf-tutor"><b>Source code</b></a></p>
+</td>
+</tr>
+</table>
 
-🔗 https://github.com/Aswathyvk/drift-sentinel
+<details>
+<summary><b>More projects</b> (TalentTrace, AI Interview System, RetailForecast)</summary>
+<br>
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🧑‍💼 TalentTrace</h3>
+<p>Ranks resumes using NLP and semantic similarity.</p>
+<p><code>spaCy</code> <code>React</code> <code>sentence-transformers</code></p>
+<p><a href="https://github.com/Aswathyvk/TalentTrace"><b>Source code</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🤖 AI Interview System</h3>
+<p>RAG-based mock interview questions and feedback.</p>
+<p><code>FAISS</code> <code>MiniLM</code> <code>Groq</code> <code>React</code></p>
+<p><a href="https://github.com/Aswathyvk/pgagi-screening"><b>Source code</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📊 RetailForecast</h3>
+<p>Forecasts retail product demand (academic project).</p>
+<p><code>Django</code> <code>Flutter</code> <code>ARIMA</code></p>
+<p><a href="https://github.com/Aswathyvk/Demand_forecasting"><b>Source code</b></a></p>
+</td>
+</tr>
+</table>
 
-### 📄 StudyAI — AI PDF Tutor
-- FastAPI + React app that turns any PDF into an interactive tutor using Groq LLM (LLaMA 3.3-70B)
-- Deployed end-to-end (Render + Vercel)
-- **Live:** https://ai-pdf-tutor-seven.vercel.app
+</details>
 
-🔗 https://github.com/Aswathyvk/StudyAI
-
----
-
-### 🧑‍💼 TalentTrace — Resume & Talent Analysis
-- NLP-driven resume analysis: spaCy + sentence-transformers + scikit-learn
-- React/Recharts dashboard for visual insights
-
-🔗 https://github.com/Aswathyvk/TalentTrace
-
----
-
-### 🤖 pgagi-screening — AI Interview System
-- RAG pipeline (FAISS + MiniLM + Groq LLM) with FastAPI + React/Vite
-- Built end-to-end in a single focused session
-
-🔗 https://github.com/Aswathyvk/pgagi-screening
-
----
-
-### 📊 RetailForecast — ML Demand Forecasting
-- Retail demand forecasting: Random Forest, Linear Regression, ARIMA/SARIMA
-- Django backend + Flutter frontend, PostgreSQL/SQLite
-- *Academic project (MCA), local/dev environment*
-
-🔗 https://github.com/Aswathyvk/Demand_forecasting
-
----
-
-## 📊 GitHub Stats
+## 📈 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aswathyvk&show_icons=true&theme=tokyonight" />
-  <img src="https://streak-stats.demolab.com/?user=Aswathyvk&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com/?user=Aswathyvk&theme=tokyonight" alt="GitHub streak">
 </p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aswathyvk&theme=tokyo-night" />
-</p>
-
----
 
 ## 📜 Certifications
-Oracle — Agentic AI Certified Foundations Associate · Meta — Programming in Python
-IBM — Python for Data Science, AI & Development · SAS — SQL
+
+- Agentic AI Certified Foundations Associate, **Oracle**
+- Programming in Python, **Meta**
+- Python for Data Science, AI & Development, **IBM**
+- SQL using SAS, **SAS**
 
 ---
 
-## 📬 Connect With Me
 
-<p>
-  📧 aswathyvk832@gmail.com <br>
-  🔗 LinkedIn: https://www.linkedin.com/in/aswathy-vk-034465280/ <br>
-  🌐 Portfolio: https://aswathyvk.github.io <br>
-  📄 Resume: https://drive.google.com/file/d/1oq_zPfCf0fB92lYd0Si4NbFewItRLTJo/view?usp=drivesdk
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Aswathyvk&label=Profile%20views&color=0e75b6&style=flat" />
-</p>
-
----
-
-⭐️ From <a href="https://github.com/Aswathyvk">Aswathyvk</a>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1a33,60:12457a,100:0f766e&height=100&section=footer" width="100%" alt=""></p>
